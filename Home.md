@@ -1,0 +1,1 @@
+![Manus Island Regional Processing Center](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Manus_Island_regional_processing_facility_2012.jpg/1599px-Manus_Island_regional_processing_facility_2012.jpg)
